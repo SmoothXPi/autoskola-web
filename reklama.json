@@ -1,0 +1,7 @@
+{
+  "_": "Vzdálený vypínač reklam aplikace Autoškola (jen Android). Aplikace ho čte nejvýš 1× denně. Vypnutí: přepsat true na false (projeví se do druhého dne). Chybějící soubor nebo cokoli jiného než true = reklamy vypnuté.",
+  "android": {
+    "banner": true,
+    "rewarded": true
+  }
+}
